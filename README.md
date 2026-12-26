@@ -1,8 +1,29 @@
-<img src="assets/header.webp" width="100%" alt="Ghanshyam Paunikar, AI and data engineer in Pune. A laptop showing Piano Tutor, Innerbloom and F1 Race Predictor.">
+<div align="center">
+  <img width="100%" alt="Profile" src="https://github.com/user-attachments/assets/b2c10181-8d2d-43a7-91d0-6ddae322efd0" />
 
-I'm an AI and data engineer in Pune. I build voice assistants, private AI tools and computer vision apps, and I'm open to roles.
 
-[Portfolio](https://ghanshyampaunikar.com) · [LinkedIn](https://www.linkedin.com/in/ghanshyampaunikar/) · [Medium](https://medium.com/@ghanshyampaunikar) · [Email](mailto:ghanshyampaunikar@gmail.com)
+**AI & Data Engineer · Data Scientist · NLP · Computer Vision · Generative AI**
+
+*Pune, India · Open to roles · 2026*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ghanshyampaunikar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ghanshyampaunikar.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ghanshyampaunikar@gmail.com)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ghanshyampaunikar)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ghanshyampaunikar)
+
+</div>
+
+---
+
+## About
+
+Pune-based AI & Data practitioner, previously Data Analyst at Sigma AI. I build production-ready systems across NLP, computer vision, generative AI, and MLOps. Not prototypes — things that ship.
+
+```
+3+ Years in production AI     |  95%+ Model accuracy (CV systems)
+6  Shipped projects           |  45%  Engagement lift from GenAI characters
+```
 
 ---
 
@@ -73,6 +94,10 @@ I'm an AI and data engineer in Pune. I build voice assistants, private AI tools 
 ## 📊 GitHub Stats
 
 <div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GhanshyamPaunikar&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff)
+&nbsp;
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GhanshyamPaunikar&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=GhanshyamPaunikar&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff)
 
